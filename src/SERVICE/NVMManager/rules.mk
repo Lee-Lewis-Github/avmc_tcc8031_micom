@@ -1,0 +1,4 @@
+INCLUDE += -I$(TOPDIR)/SERVICE/NVMManager
+
+SRC += \
+	$(TOPDIR)/SERVICE/NVMManager/NVMManager.c

@@ -1,0 +1,5 @@
+INCLUDE += -I$(TOPDIR)/SERVICE/IPC
+
+SRC += \
+	$(TOPDIR)/SERVICE/IPC/tcc_ipc_protocol.c \
+	$(TOPDIR)/SERVICE/IPC/IPC_Parser.c

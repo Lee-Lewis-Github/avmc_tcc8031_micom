@@ -1,0 +1,17 @@
+#!gbuild
+#component target_resources
+[Project]
+standalone_ram_debug_tcc8030.ld
+standalone_romcopy_tcc8030_snor.ld
+default.con
+resource_readme.txt
+standalone_ram.ld
+standalone_romcopy.ld
+standalone_romrun.ld
+standalone_romdebug.ld
+standalone_pic.ld
+standalone_pid.ld
+standalone_picpid.ld
+mpserv_standard.mbs
+ocdserv_standard.mbs
+hpserv_standard.mbs

@@ -1,0 +1,5 @@
+INCLUDE += -I$(TOPDIR)/HAL/HAL_ILL_PWM_OUT
+
+SRC 	+= \
+	$(TOPDIR)/HAL/HAL_ILL_PWM_OUT/HAL_IlluminatePwmOut.c
+
